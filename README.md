@@ -1,2 +1,2 @@
-# CosmOS
-CosmOS is an OS project from scratch
+# PixOS
+PixOS is an OS project from scratch
